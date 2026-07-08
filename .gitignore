@@ -1,0 +1,27 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Dataset images (too large for GitHub, download separately - see README)
+data/train/**/*.jpg
+data/train/**/*.jpeg
+data/train/**/*.png
+data/val/**/*.jpg
+data/val/**/*.jpeg
+data/val/**/*.png
+data/test/**/*.jpg
+data/test/**/*.jpeg
+data/test/**/*.png
+
+# Sample/test videos
+sample_videos/*.mp4
+sample_videos/*.avi
+
+# Trained model weights (large binary files)
+models/*.keras
+models/*.h5
+
+# Generated outputs
+output/*.png
+output/*.txt
