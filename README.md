@@ -149,4 +149,4 @@ This API can be wired into a monitoring dashboard, SMS/email alert bot, or IoT c
 This project is for educational purposes, built as part of a hands-on deep learning and computer vision learning path.
 
 ## 🙋 Author
-Mahendra
+HarINandish
